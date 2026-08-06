@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --dark: #07111c;
+  --navy: #0e253a;
+  --navy-light: #1a2e44;
+  --gold: #c6b583;
+  --cream: #f0ece0;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background-color: var(--dark);
+  color: var(--cream);
+  font-family: 'Archivo', system-ui, sans-serif;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+input, select, textarea, button {
+  font-family: 'Archivo', system-ui, sans-serif;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 3px; }
+
+*:focus-visible {
+  outline: 2px solid var(--gold) !important;
+  outline-offset: 1px !important;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+}
+
+@keyframes toast-in {
+  from { opacity: 0; transform: translate(-50%, 8px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
